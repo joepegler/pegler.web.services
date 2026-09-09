@@ -2,11 +2,11 @@
   "basics": {
     "name": "Joe Pegler",
     "location": "Cork, Ireland",
-    "label": "Staff-level Blockchain Infrastructure Engineer",
-    "specialties": "Transaction Systems · EVM + Solana · Protocol Integrations · SDKs",
+    "label": "Chief Technology Officer at Zyfai · Hands-on Technical Leader",
+    "specialties": "Programmable Onchain Capital · Transaction Systems · Smart Accounts · SDKs",
     "email": "pegler.web.services@gmail.com",
     "url": "https://peglerweb.services",
-    "summary": "Staff-level blockchain backend and infrastructure engineer designing and operating production transaction systems across EVM and Solana. My work covers execution infrastructure, protocol integrations, multi-chain routing, RPC and simulation paths, and typed SDKs, with particularly deep experience in smart accounts and ERC-4337. I own technical verticals from problem definition and architecture through production rollout, balancing reliability, latency, developer experience, and time-to-market with product and engineering stakeholders. I use AI-assisted workflows for codebase exploration, implementation, testing, debugging, and review while retaining ownership of architecture, correctness, and production decisions.",
+    "summary": "Hands-on CTO and staff-level software engineer with 13 years of experience building production financial and blockchain systems. Currently responsible for backend, SDK, infrastructure, security, and technical architecture at Zyfai. Previously owned transaction execution across EVM and Solana at defi.app, supporting $100M+ in daily volume and 5k to 7k swaps per day, and built smart-account SDK infrastructure at Biconomy. Deep experience in TypeScript, smart accounts, DeFi integrations, SDK design, and reliability-critical execution systems.",
     "profiles": [
       {
         "network": "GitHub",
@@ -26,6 +26,23 @@
     "Standardized routing and execution across heterogeneous DEX, bridge, and solver providers (LiFi, Jupiter, 1inch, Odos, Mayan, LayerZero, Relay), placing EVM and Solana simulation and transaction safety behind a consistent typed surface used by frontend and backend teams."
   ],
   "work": [
+    {
+      "company": "Zyfai",
+      "position": "Chief Technology Officer",
+      "startDate": "2026-09-01",
+      "workMode": "remote",
+      "isCurrentRole": true,
+      "start": {
+        "year": 2026,
+        "month": 9
+      },
+      "summary": "Hands-on technical leadership for Zyfai’s automated DeFi yield and capital-management infrastructure.",
+      "highlights": [
+        "Own technical direction across backend systems, SDKs, infrastructure, security, and platform architecture.",
+        "Lead the evolution of smart-account-based execution, automated monitoring and rebalancing, and protocol integrations.",
+        "Work with the founder and product and engineering contributors to shape the technical roadmap while remaining directly involved in implementation."
+      ]
+    },
     {
       "company": "defi.app",
       "position": "Web3 Infrastructure Engineer",

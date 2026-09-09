@@ -22,7 +22,7 @@ const GTM_BODY = `    <!-- Google Tag Manager (noscript) -->
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->`;
 const DEFAULT_OG_IMAGE = "/assets/og.png";
-const DEFAULT_OG_IMAGE_ALT = "Joe Pegler, Staff Infrastructure Engineer";
+const DEFAULT_OG_IMAGE_ALT = "Joe Pegler";
 const OG_IMAGE_WIDTH = "1200";
 const OG_IMAGE_HEIGHT = "630";
 const POSTS_SOURCES = fs.existsSync(POSTS_DIR)
